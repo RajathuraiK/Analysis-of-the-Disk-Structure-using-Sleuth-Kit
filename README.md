@@ -1,4 +1,9 @@
 # Analysis-of-the-Disk-Structure-using-Sleuth-Kit
+
+## Name: Rajathurai K
+## Reg.no: 212225100036
+
+
 ## AIM:
 To analyze the disk structure of a given disk image using Sleuth Kit tools in Kali Linux.
 
@@ -71,6 +76,14 @@ icat.exe -o 2048 C:\forensics\disk.dd 6 > C:\forensics\image.jpg
 ```
 ## OUTPUT:
 Disk Structure Analysis Results
+
+![alt text](output-01.png)
+
+![alt text](output-02.png) 
+
+![alt text](output-03.png) 
+
+![alt text](output-04.png)
 
 ## RESULT:
 The analysis was performed successfully using Sleuth Kit, and the disk structure was understood in detail.
